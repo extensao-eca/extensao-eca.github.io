@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1" name="viewport"><title>Extensão – Engenharia de Controle e Automação | Portal complementar de extensão ECA</title><style>
+*{box-sizing:border-box}
+html{font-size:100%;scroll-padding-top:1rem}
+body{overflow-wrap:anywhere;margin:0;background:#fff;color:#161616;font:1rem/1.65 'Open Sans',Arial,sans-serif}
+a{color:#086581;text-decoration:underline;text-underline-offset:.15em}
+a:hover{color:#174c32}
+a:focus,button:focus,summary:focus,[tabindex]:focus{outline:3px solid #145d36;outline-offset:4px}
+button{font:inherit;cursor:pointer}
+.access{max-width:990px;margin:auto;padding:.5rem 1.125rem;display:flex;flex-wrap:wrap;gap:.5rem 1rem;border-bottom:1px solid #ddd;font-size:.875rem;align-items:center}
+.access button{background:#fff;color:#161616;border:1px solid #646464;border-radius:3px;padding:.3rem .6rem;min-height:32px}
+.layout{max-width:990px;margin:auto;display:grid;grid-template-columns:156px minmax(0,1fr);gap:48px;padding:0 18px 30px}
+.side span{display:block;padding:5px 20px;border-bottom:1px solid #e4e4e4;color:#344955;font-size:.875rem;line-height:1.45}
+.side .end{margin-top:25px;border-top:3px solid #005b20;color:#185d31;font-size:.75rem;background:#f5f5f5}
+.tabs{display:flex;flex-wrap:wrap;gap:0 2px;border-bottom:1px solid #ddd;margin-bottom:38px}
+.tabs span,.tabs a{padding:10px 12px;color:#086581;font-size:.875rem}
+.tabs a{border:1px solid #ddd;border-bottom:1px solid white;border-radius:4px 4px 0 0;margin-bottom:-1px;color:#333}
+h1,h2,h3{line-height:1.35;color:#101010}
+h1,h2{font-size:1.5rem;margin:0 0 1rem}
+h2{margin:1.5rem 0 .75rem}
+h3{font-size:1.125rem;margin:1.25rem 0 .75rem}
+p{margin:0 0 1rem}
+.curricular{margin-left:30px}
+.cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0 26px}
+.cards li{min-width:0}
+.card{height:100%;min-height:106px;background:#f2f3f3;border:1px solid #85948a;border-radius:3px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:12px 8px;color:#34434a;font-size:.9375rem;font-weight:600;overflow-wrap:anywhere}
+.card:hover,.card:focus{background:#e7eee8;color:#145a2d}
+.card svg{width:26px;height:26px;stroke:#226b36;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.footer{border-top:4px solid #20313c;margin-top:40px;padding-top:16px;font-size:.875rem;color:#344955}
+.tag{display:inline-block;background:#eee;border:1px solid #aaa;border-radius:3px;padding:2px 8px;margin:3px}
+.detail{display:none}
+.detail:target{display:block}
+.detail:target~.home{display:none}
+.back{display:inline-block;margin-bottom:18px;min-height:32px}
+.muted,.pending{color:#555;font-size:.9375rem}
+.tablewrap{max-width:100%;overflow:auto;margin:1rem 0}
+table{min-width:27.5rem;border-collapse:collapse;width:100%;font-size:.875rem}
+caption{text-align:left;font-weight:600;margin-bottom:.5rem}
+th,td{padding:10px 7px;border-bottom:1px solid #aaa;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{background:#f1f2f2;color:#35444b}
+td{min-width:0}
+.preview{font-size:.875rem;color:#555;margin:15px 0 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.contrast{background:#000;color:#fff}
+.contrast a{color:#ff0}
+.contrast h1,.contrast h2,.contrast h3,.contrast .muted,.contrast .pending,.contrast .preview,.contrast .footer,.contrast .side span,.contrast .tabs span{color:#fff}
+.contrast .card,.contrast th,.contrast .tag,.contrast button,.contrast .side .end{background:#000;color:#fff;border-color:#fff}
+.contrast .card svg{stroke:#ff0}
+.contrast .card:hover,.contrast .card:focus{background:#222;color:#ff0}
+.contrast :focus{outline-color:#ff0}
+.contrast .tabs a{color:#ff0;background:#000}
+.contrast .footer{border-color:#fff}
+@media(max-width:760px){.layout{display:block;padding:0 18px}
+.side{display:none}
+.curricular{margin-left:0}
+.tabs{margin-bottom:25px}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:460px){.cards{grid-template-columns:1fr}
+.tablewrap{overflow-x:auto}
+}
+@media(forced-colors:active){.card,button{border:1px solid ButtonText}
+.card svg{stroke:LinkText}
+}
+</style></head>
+<body>
+<nav aria-label="Recursos de acessibilidade do portal complementar" class="access"><a accesskey="1" href="#conteudo">Ir para conteúdo (1)</a><a accesskey="2" href="#abas">Ir para navegação (2)</a><a accesskey="4" href="#rodape">Ir para rodapé (4)</a><a href="https://ifsp.edu.br/index.php/conteudo-do-menu-superior/8-assuntos/33-acessibilidade">Acessibilidade do IFSP</a>
+<button aria-pressed="false" hidden id="contraste" type="button">Alto contraste</button></nav>
+<div class="layout">
+<aside aria-label="Menu institucional ilustrativo (não interativo)" class="side"><span>Conselho de Campus - CONCAM</span><span>Reitoria</span><span>Logos e identidade visual</span><span>Serviço de Informação ao Cidadão (SIC)</span><span>O câmpus</span><span>Vagas - Estagiários e Prof. Substitutos</span><span>Documentos institucionais e arquivos do Portal</span><span>e-Agenda Direção</span><span>Administração</span><span>Horário de atendimento</span><span>Calendário acadêmico</span><span>Plano de Desenvolvimento Institucional - PDI</span><span>Projeto Político Pedagógico (PPP)</span><span>Plano Diretor</span><span>Plano Anual de Contratação - PAC</span><span>Comissão Própria de Avaliação - CPA</span><span class="end">ENSINO | PESQUISA | EXTENSÃO</span></aside>
+<main id="conteudo" tabindex="-1">
+<nav aria-label="Navegação ilustrativa do curso" class="tabs" id="abas" tabindex="-1"><a class="course-link" href="https://hto.ifsp.edu.br/index.php/cursos/99-institucional/curso-engenharia-de-controle-e-automacao-eca/1158-eca">O curso (portal IFSP)</a><span>Projeto pedagógico</span><span>Grade horária</span><span>Estágio</span><span>TCC</span><span>Aproveitamento de estudos</span><span>Atividades complementares</span><span>Pesquisa</span><a aria-current="page" href="#inicio">Extensão</a><span>Gestão do curso</span></nav>
+<section aria-labelledby="baja-titulo" class="detail" id="baja" tabindex="-1"><a class="back" href="#inicio">‹ Extensão / Curricularização da extensão</a>
+<h1 id="baja-titulo" tabindex="-1">Baja IFSpeed</h1>
+<p><strong>Coordenador:</strong> Leonardo Barufaldi</p>
+<p>O projeto Baja IFSpeed é a equipe de Baja SAE do campus Hortolândia. Teve o início de suas atividades em 2020, junto com a abertura do curso.</p>
+<p><strong>Website oficial:</strong> <span class="pending">Pendente</span></p>
+<h2>Histórico das ações de extensão curricular</h2>
+<section aria-label="Tabela de histórico de Baja IFSpeed" class="tablewrap" tabindex="0">
+<table><caption>Edições e documentação — Baja IFSpeed</caption><thead>
+<tr><th scope="col">Semestre</th><th scope="col">Ação</th><th scope="col">Website</th><th scope="col">GitHub</th><th scope="col">Relatório</th></tr></thead><tbody>
+<tr><td>2026/2</td><th scope="row">Baja IFSpeed e Competição de Rolimã</th><td class="pending">Pendente</td><td class="pending">Pendente</td><td class="pending">Pendente</td></tr></tbody></table></section>
+<p class="muted">A documentação da edição de 2026/2 está pendente.</p></section>
+<section aria-labelledby="xadrez-titulo" class="detail" id="xadrez" tabindex="-1"><a class="back" href="#inicio">‹ Extensão / Curricularização da extensão</a>
+<h1 id="xadrez-titulo" tabindex="-1">Clube de Xadrez</h1>
+<p><strong>Coordenador:</strong> Renato Silva</p>
+<p>O Clube de Xadrez do campus Hortolândia tem como objetivo popularizar o jogo de xadrez entre os estudantes.</p>
+<p><strong>Website oficial:</strong> <a href="https://extensao-eca.github.io/clube-de-xadrez/">Clube de Xadrez</a></p>
+<h2>Histórico das ações de extensão curricular</h2>
+<section aria-label="Tabela de histórico de Clube de Xadrez" class="tablewrap" tabindex="0">
+<table><caption>Edições e documentação — Clube de Xadrez</caption><thead>
+<tr><th scope="col">Semestre</th><th scope="col">Ação</th><th scope="col">Website</th><th scope="col">GitHub</th><th scope="col">Relatório</th></tr></thead><tbody>
+<tr><td>2026/2</td><th scope="row">Clube de Xadrez do IFSP</th><td><a href="https://extensao-eca.github.io/clube-de-xadrez/" aria-label="Visitar site de Clube de Xadrez">Visitar site</a></td><td><a href="https://github.com/extensao-eca/clube-de-xadrez" aria-label="Ver repositório de Clube de Xadrez no GitHub">Ver repositório</a></td><td class="pending">Não publicado</td></tr></tbody></table></section>
+<p class="muted">Em 2026/2, a equipe desenvolveu um sistema de registro automático de partidas com câmera ESP32-CAM e visão computacional.</p></section>
+<section aria-labelledby="horta-titulo" class="detail" id="horta" tabindex="-1"><a class="back" href="#inicio">‹ Extensão / Curricularização da extensão</a>
+<h1 id="horta-titulo" tabindex="-1">Horta Experimental</h1>
+<p><strong>Coordenador:</strong> Naur</p>
+<p><strong>Websites oficiais:</strong> <a href="https://extensao-eca.github.io/horta-automacao/">Automação do tanque de nutrientes</a> · <a href="https://extensao-eca.github.io/horta-painel-solar/">Painel solar</a></p>
+<h2>Histórico das ações de extensão curricular</h2>
+<section aria-label="Tabela de histórico de Horta Experimental" class="tablewrap" tabindex="0">
+<table><caption>Edições e documentação — Horta Experimental</caption><thead>
+<tr><th scope="col">Semestre</th><th scope="col">Ação</th><th scope="col">Website</th><th scope="col">GitHub</th><th scope="col">Relatório</th></tr></thead><tbody>
+<tr><td>2026/2</td><th scope="row">Automação do tanque de nutrientes</th><td><a href="https://extensao-eca.github.io/horta-automacao/" aria-label="Visitar site de Automação do tanque de nutrientes">Visitar site</a></td><td><a href="https://github.com/extensao-eca/horta-automacao" aria-label="Ver repositório de Automação do tanque de nutrientes no GitHub">Ver repositório</a></td><td class="pending">Não publicado</td></tr>
+<tr><td>2026/2</td><th scope="row">Painel solar</th><td><a href="https://extensao-eca.github.io/horta-painel-solar/" aria-label="Visitar site de Painel solar">Visitar site</a></td><td><a href="https://github.com/extensao-eca/horta-painel-solar" aria-label="Ver repositório de Painel solar no GitHub">Ver repositório</a></td><td class="pending">Não publicado</td></tr></tbody></table></section>
+<p class="muted">Em 2026/2, uma equipe simulou a dosagem automática de nutrientes para hidroponia. A outra estudou o dimensionamento de um sistema solar para a bomba de recirculação.</p></section>
+<section aria-labelledby="robotica-titulo" class="detail" id="robotica" tabindex="-1"><a class="back" href="#inicio">‹ Extensão / Curricularização da extensão</a>
+<h1 id="robotica-titulo" tabindex="-1">Torneio de Robótica</h1>
+<p><strong>Coordenador:</strong> Luiz Marangoni</p>
+<p><strong>Website oficial:</strong> <a href="https://extensao-eca.github.io/torneio-de-robotica/">Torneio de Robótica</a></p>
+<h2>Histórico das ações de extensão curricular</h2>
+<section aria-label="Tabela de histórico de Torneio de Robótica" class="tablewrap" tabindex="0">
+<table><caption>Edições e documentação — Torneio de Robótica</caption><thead>
+<tr><th scope="col">Semestre</th><th scope="col">Ação</th><th scope="col">Website</th><th scope="col">GitHub</th><th scope="col">Relatório</th></tr></thead><tbody>
+<tr><td>2026/2</td><th scope="row">Torneio de Robótica com LEGO Mindstorms na SNCT</th><td><a href="https://extensao-eca.github.io/torneio-de-robotica/" aria-label="Visitar site de Torneio de Robótica">Visitar site</a></td><td><a href="https://github.com/extensao-eca/torneio-de-robotica" aria-label="Ver repositório de Torneio de Robótica no GitHub">Ver repositório</a></td><td class="pending">Não publicado</td></tr></tbody></table></section>
+<p class="muted">Na SNCT de 2026, seis equipes participaram da competição de robôs seguidores de linha com kits LEGO Mindstorms.</p></section>
+<section aria-labelledby="meninas-titulo" class="detail" id="meninas" tabindex="-1"><a class="back" href="#inicio">‹ Extensão / Curricularização da extensão</a>
+<h1 id="meninas-titulo" tabindex="-1">Meninas Digitais</h1>
+<p><strong>Coordenador:</strong> Luiz Marangoni</p>
+<p><strong>Website oficial:</strong> <a href="https://extensao-eca.github.io/meninas-digitais-glow-up-garden/">Oficina Glow Up Garden</a></p>
+<h2>Histórico das ações de extensão curricular</h2>
+<section aria-label="Tabela de histórico de Meninas Digitais" class="tablewrap" tabindex="0">
+<table><caption>Edições e documentação — Meninas Digitais</caption><thead>
+<tr><th scope="col">Semestre</th><th scope="col">Ação</th><th scope="col">Website</th><th scope="col">GitHub</th><th scope="col">Relatório</th></tr></thead><tbody>
+<tr><td>2026/2</td><th scope="row">Oficina Glow Up Garden</th><td><a href="https://extensao-eca.github.io/meninas-digitais-glow-up-garden/" aria-label="Visitar site de Oficina Glow Up Garden">Visitar site</a></td><td><a href="https://github.com/extensao-eca/meninas-digitais-glow-up-garden" aria-label="Ver repositório de Oficina Glow Up Garden no GitHub">Ver repositório</a></td><td class="pending">Não publicado</td></tr></tbody></table></section>
+<p class="muted">Em 27 de outubro de 2026, as participantes da oficina montaram e testaram protótipos eletrônicos com o microcontrolador ESP32-C3.</p></section>
+<section aria-labelledby="engenharia-titulo" class="detail" id="engenharia" tabindex="-1"><a class="back" href="#inicio">‹ Extensão / Curricularização da extensão</a>
+<h1 id="engenharia-titulo" tabindex="-1">Semana da Engenharia</h1>
+<p><strong>Coordenador:</strong> A confirmar</p>
+<p><strong>Website oficial:</strong> <a href="https://extensao-eca.github.io/semana-da-engenharia/">Semana da Engenharia</a></p>
+<h2>Histórico das ações de extensão curricular</h2>
+<section aria-label="Tabela de histórico de Semana da Engenharia" class="tablewrap" tabindex="0">
+<table><caption>Edições e documentação — Semana da Engenharia</caption><thead>
+<tr><th scope="col">Semestre</th><th scope="col">Ação</th><th scope="col">Website</th><th scope="col">GitHub</th><th scope="col">Relatório</th></tr></thead><tbody>
+<tr><td>2026/2</td><th scope="row">Semana da Engenharia do Campus Hortolândia</th><td><a href="https://extensao-eca.github.io/semana-da-engenharia/" aria-label="Visitar site de Semana da Engenharia">Visitar site</a></td><td><a href="https://github.com/extensao-eca/semana-da-engenharia" aria-label="Ver repositório de Semana da Engenharia no GitHub">Ver repositório</a></td><td class="pending">Não publicado</td></tr></tbody></table></section>
+<p class="muted">A primeira edição, em novembro de 2026, reuniu estudantes e profissionais em quatro dias de palestras e atividades práticas de engenharia.</p></section>
+<section aria-labelledby="inicio-titulo" class="home" id="inicio" tabindex="-1">
+<h1 id="inicio-titulo" tabindex="-1">Extensão</h1>
+<p>Os projetos de extensão têm como objetivo transferir o conhecimento gerado dentro do ambiente acadêmico para a sociedade. A seguir estão listadas algumas das ações de extensão institucionalizadas das quais participam docentes e estudantes do curso de Engenharia de Controle e Automação</p>
+<section class="curricular">
+<h2>Curricularização da extensão</h2>
+<p>Desde o PPC 2.0, a extensão faz parte do currículo do curso. Ela é exercida por meio de atividades extensionistas em algumas disciplinas específicas e também nos componentes Atividade de Extensão, nos quais os estudantes participam da disseminação do conhecimento acadêmico em favor da sociedade local.</p>
+<h3>Projetos e ações de extensão curricular</h3>
+<ul class="cards">
+<li><a class="card" href="#baja"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M3 16h2l2-6h10l4 6v4h-3m-10 0H3v-4m4 4a2 2 0 1 0 0 .01m10 0a2 2 0 1 0 0 .01M7 10l2-5h6l2 5"></path></svg><span>Baja IFSpeed</span></a></li>
+<li><a class="card" href="#xadrez"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M7 20h10M8 17h8l-1-5 3-3-5-6-5 3-2 6h6l-4 5z"></path></svg><span>Clube de Xadrez</span></a></li>
+<li><a class="card" href="#horta"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 21V10M12 15C4 15 3 10 3 5c6 0 9 3 9 10m0 2c7 0 9-4 9-9-6 0-9 3-9 9"></path></svg><span>Horta Experimental</span></a></li>
+<li><a class="card" href="#robotica"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 3v4M5 8h14v11H5zM2 11v5m20-5v5M9 12h.01M15 12h.01M9 16h6"></path></svg><span>Torneio de Robótica</span></a></li>
+<li><a class="card" href="#meninas"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 4h16v12H4zM2 20h20M9 8l-2 2 2 2m6-4 2 2-2 2"></path></svg><span>Meninas Digitais</span></a></li>
+<li><a class="card" href="#engenharia"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"></path></svg><span>Semana da Engenharia</span></a></li></ul></section></section>
+<footer class="footer" id="rodape" tabindex="-1">registrado em: <span class="tag">Institucional</span> <span class="tag">Curso: Engenharia de Controle e Automação (ECA)</span>
+<p class="preview">Portal complementar de extensão do curso de ECA do IFSP Câmpus Hortolândia. Não substitui o portal oficial do IFSP. Menus institucionais ilustrativos.</p></footer></main></div>
+<script>
+(() => {
+  const button = document.getElementById('contraste');
+  button.hidden = false;
+  button.addEventListener('click', () => {
+    const enabled = document.body.classList.toggle('contrast');
+    button.setAttribute('aria-pressed', String(enabled));
+  });
+
+  const projects = [...document.querySelectorAll('.detail')];
+  const home = document.getElementById('inicio');
+  const courseTab = document.querySelector('.tabs a[href="#inicio"]');
+  let current;
+
+  // Os atalhos deslocam o foco sem substituir a URL do projeto.
+  document.querySelectorAll('.access [accesskey]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey) return;
+      event.preventDefault();
+      const target = document.querySelector(link.hash);
+      target.focus();
+      target.scrollIntoView();
+    });
+  });
+
+  function route(moveFocus) {
+    const id = location.hash.slice(1);
+    const previous = current;
+    current = projects.find(section => section.id === id);
+    projects.forEach(section => {
+      section.style.display = section === current ? 'block' : 'none';
+    });
+    home.style.display = current ? 'none' : 'block';
+    courseTab.setAttribute('aria-current', current ? 'location' : 'page');
+    const heading = (current || home).querySelector('h1');
+    document.title = heading.textContent + ' – Engenharia de Controle e Automação | Portal complementar de extensão ECA';
+    if (!moveFocus) return;
+    if (current) heading.focus();
+    else if (previous && (!id || id === 'inicio')) {
+      home.querySelector('a[href="#' + previous.id + '"]').focus();
+    } else if (id === 'inicio') heading.focus();
+  }
+
+  window.addEventListener('hashchange', () => route(true));
+  route(false);
+})();
+</script>
+</body>
+</html>
